@@ -1,4 +1,4 @@
-# Collaborative Task Manager (Team Kanban)
+# Collaborative Task Manager
 
 A full-stack, enterprise-grade Kanban board task management system designed with modern SaaS aesthetic, fractional indexing, optimistic drag-and-drop with rollback, and secure refresh token rotation.
 
